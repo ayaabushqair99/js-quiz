@@ -1,38 +1,146 @@
-.App {
-  text-align: center;
+button {
+  cursor: pointer;
+}
+.teacherBtn {
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f5f5f5;
+}
+.btn {
+  align-items: center;
+  color: #ffffff;
+  background: #58cc02;
+  border: none !important;
+  box-shadow: 0 4px 0 #58a700;
+  border-radius: 12px;
+  cursor: pointer;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.btn:active {
+  box-shadow: none;
+  transform: translate(0, 4px);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.div {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  padding: 15px;
+  background-color: #f8f9fa;
+  padding-bottom: 60px;
+}
+
+.frame {
+  width: 90%;
+  max-width: 900px;
+  background-color: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  overflow-x: auto;
+}
+input {
+  border: 2px solid #ccc;
+  outline: none;
+}
+input:focus {
+  border-color: #58a700;
+}
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 12px 0;
+  font-size: 14px;
+  color: #666;
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  z-index: 1000;
+}
+/* start screen */
+.input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+/* quiz screen */
+.timeCount {
+  display: flex;
+  justify-content: space-between;
+  color: red;
+}
+.options {
+  display: block;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+.backNextSubmit {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+/* teacher auth modal */
+.authModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
-
-.App-link {
-  color: #61dafb;
+.authModalChild {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: left;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.password {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+.authModalBtn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+/* teacher dashboard */
+.teacherDashboard {
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px; /* تمنع انكماش الأعمدة بشكل مشوه */
+  font-size: 14px;
+}
+.selectedStudent {
+  margin-top: 20px;
+  border-top: 2px solid #333;
+  padding-top: 10px;
+}
+.selectedStudentChild {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 6px;
 }
